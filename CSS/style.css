@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eaeaea;
+}
+
+/* Navbar */
+.navbar {
+    background: #2f3e46;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.icons {
+    font-size: 18px;
+}
+
+/* Layout */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.card {
+    background: #f5f5f5;
+    width: 90%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* Preview */
+.preview {
+    background: white;
+    height: 200px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+/* Booking */
+.booking {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Calendar */
+.calendar {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.calendar table {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.calendar th, .calendar td {
+    padding: 5px;
+}
+
+/* Form */
+.form {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    background: #e0e0e0;
+}
+
+.price {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.price p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.total {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2f3e46;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
